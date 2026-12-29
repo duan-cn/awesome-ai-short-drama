@@ -137,9 +137,10 @@ _最后同步：2026-12-29 17:33 (UTC+8) · 数据源：[duan.cn 实时热点榜
 ## 7. 开源提示词、单国榜单与风控实操清单
 
 - 🎬 [AI 短剧 90 秒分镜 & 首 3 秒强钩子 Prompt 模板](./prompts/ai-short-drama-storyboard.md)
+- 🤖 [可灵 Kling vs Vidu vs 万相 Wan vs 即梦 Seedance：AI 短剧视频模型实测对比](https://duan.cn/qa/kling-vs-vidu-vs-wan?ref=github)
 - 💰 [2026 AI 短剧视频模型真实成片单价与 60 集预算实测对比](https://duan.cn/qa/ai-video-models-cost?ref=github)
 - ⚔️ [ReelShort vs DramaBox vs NetShort 实时排名与打法对比（46 国数据）](https://duan.cn/qa/reelshort-vs-dramabox?ref=github)
-- 🌍 **核心单国短剧实时双端榜**：[美国 US](https://duan.cn/rankings/country/us?ref=github) · [日本 JP](https://duan.cn/rankings/country/jp?ref=github) · [韩国 KR](https://duan.cn/rankings/country/kr?ref=github) · [英国 GB](https://duan.cn/rankings/country/gb?ref=github) · [巴西 BR](https://duan.cn/rankings/country/br?ref=github) · [墨西哥 MX](https://duan.cn/rankings/country/mx?ref=github) · [泰国 TH](https://duan.cn/rankings/country/th?ref=github) · [印尼 ID](https://duan.cn/rankings/country/id?ref=github) · [English Global Hub](https://duan.cn/en?ref=github)
+- 🌍 **46 国单国短剧实时双端榜**：[美国 US](https://duan.cn/rankings/country/us?ref=github) · [日本 JP](https://duan.cn/rankings/country/jp?ref=github) · [韩国 KR](https://duan.cn/rankings/country/kr?ref=github) · [英国 GB](https://duan.cn/rankings/country/gb?ref=github) · [德国 DE](https://duan.cn/rankings/country/de?ref=github) · [法国 FR](https://duan.cn/rankings/country/fr?ref=github) · [巴西 BR](https://duan.cn/rankings/country/br?ref=github) · [墨西哥 MX](https://duan.cn/rankings/country/mx?ref=github) · [泰国 TH](https://duan.cn/rankings/country/th?ref=github) · [印尼 ID](https://duan.cn/rankings/country/id?ref=github) · [English Global Hub](https://duan.cn/en?ref=github)
 - 🛡️ [海外短剧收单 Visa VAMP 1.5% 与 Mastercard ECM 拒付红线自查清单](./guides/visa-vamp-chargeback-checklist.md)（[完整口径指南](https://duan.cn/qa/visa-vamp-chargeback?ref=github) · [在线计算器](https://duan.cn/tools/chargeback?ref=github)）
 - 🔌 [duan.cn 官方 MCP 接入指南](./mcp/README.md)（已收录至官方全球 MCP Registry：`cn.duan/short-drama-mcp` · [duan-mcp-skills](https://github.com/duan-cn/duan-mcp-skills)）
 
