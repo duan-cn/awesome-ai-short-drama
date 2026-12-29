@@ -1,0 +1,325 @@
+{
+  "syncedAt": "2026-12-29T09:33:16.602Z",
+  "source": "https://duan.cn",
+  "modelsUpdatedAt": "2026-12-29",
+  "modelsCount": 10,
+  "radarCount": 12,
+  "hotTopicsCount": 5,
+  "models": [
+    {
+      "rank": 1,
+      "slug": "vidu-q4",
+      "name": "Vidu Q4",
+      "vendor": "生数科技",
+      "tierTag": "漫剧省钱王",
+      "duanScore": 87.7,
+      "effectiveCnyPerMin": 54,
+      "rerollFactor": 2,
+      "bestFor": "二次元漫剧主力 & 真人剧 B 级过渡省钱首选"
+    },
+    {
+      "rank": 2,
+      "slug": "kling-4-5",
+      "name": "Kling 4.5",
+      "vendor": "快手可灵",
+      "tierTag": "商业全能主力",
+      "duanScore": 86.5,
+      "effectiveCnyPerMin": 168,
+      "rerollFactor": 1.7,
+      "bestFor": "全能商业主力 · 45秒长镜头与原生立体声对白"
+    },
+    {
+      "rank": 3,
+      "slug": "veo-3-1-fast",
+      "name": "Veo 3.1 Fast",
+      "vendor": "Google",
+      "tierTag": "海外轻量化素材",
+      "duanScore": 86.2,
+      "effectiveCnyPerMin": 68,
+      "rerollFactor": 2.1,
+      "bestFor": "欧美买量测试素材 & 海外中低预算写实短剧"
+    },
+    {
+      "rank": 4,
+      "slug": "veo-3-1-pro",
+      "name": "Veo 3.1 Pro",
+      "vendor": "Google",
+      "tierTag": "欧美原生音画",
+      "duanScore": 85.5,
+      "effectiveCnyPerMin": 180,
+      "rerollFactor": 1.6,
+      "bestFor": "欧美付费短剧头部正片 · 原生英文对白与音效同步"
+    },
+    {
+      "rank": 5,
+      "slug": "wan-3-0",
+      "name": "Wan 3.0 / HappyWan",
+      "vendor": "阿里通义万相",
+      "tierTag": "写实高性价比",
+      "duanScore": 85,
+      "effectiveCnyPerMin": 145,
+      "rerollFactor": 1.8,
+      "bestFor": "写实人物美感稳 · 首尾帧衔接与视频重绘强"
+    },
+    {
+      "rank": 6,
+      "slug": "pixverse-v7",
+      "name": "PixVerse V7",
+      "vendor": "爱诗科技",
+      "tierTag": "快节奏特效强",
+      "duanScore": 84.7,
+      "effectiveCnyPerMin": 62,
+      "rerollFactor": 2.05,
+      "bestFor": "玄幻/末世/脑洞漫剧高动态特效与快测钩子"
+    },
+    {
+      "rank": 7,
+      "slug": "hailuo-2-5",
+      "name": "海螺 Hailuo 2.5",
+      "vendor": "MiniMax",
+      "tierTag": "情绪微表情强",
+      "duanScore": 84.3,
+      "effectiveCnyPerMin": 104,
+      "rerollFactor": 1.85,
+      "bestFor": "都市情感戏、哭戏/爆发戏微表情表现细腻"
+    },
+    {
+      "rank": 8,
+      "slug": "seedance-2-6",
+      "name": "Seedance 2.6",
+      "vendor": "字节跳动",
+      "tierTag": "电影级天花板",
+      "duanScore": 82.9,
+      "effectiveCnyPerMin": 375,
+      "rerollFactor": 1.5,
+      "bestFor": "高预算出海 S 级头部剧 · 极致物理与多镜一致"
+    },
+    {
+      "rank": 9,
+      "slug": "runway-gen4-5",
+      "name": "Runway Gen-4.5",
+      "vendor": "Runway",
+      "tierTag": "导演级运镜",
+      "duanScore": 82,
+      "effectiveCnyPerMin": 164,
+      "rerollFactor": 1.85,
+      "bestFor": "欧美写实质感与专业镜头笔刷/运镜轨迹控制"
+    },
+    {
+      "rank": 10,
+      "slug": "sora-2",
+      "name": "Sora 2",
+      "vendor": "OpenAI",
+      "tierTag": "复杂空间物理",
+      "duanScore": 82,
+      "effectiveCnyPerMin": 225,
+      "rerollFactor": 1.75,
+      "bestFor": "大场面灾难/科幻/复杂空间调度与长镜头叙事"
+    }
+  ],
+  "overseasRadar": [
+    {
+      "id": "silver-romance",
+      "name": "银发黄昏恋 / 50+ 熟龄逆袭",
+      "quadrant": "blue_ocean",
+      "quadrantLabel": "高潜蓝海",
+      "potentialScore": 93,
+      "crowdingScore": 28,
+      "targetMarkets": [
+        "美国",
+        "英国",
+        "加拿大",
+        "日本"
+      ],
+      "actionTip": "前 3 集切入「中年遭弃→隐藏身份/重启人生→真爱守护」，字幕字号放大 15%，避免年轻化网络黑话。"
+    },
+    {
+      "id": "suspense-revenge",
+      "name": "强反转悬疑 / 职场财阀双强",
+      "quadrant": "blue_ocean",
+      "quadrantLabel": "高潜蓝海",
+      "potentialScore": 90,
+      "crowdingScore": 42,
+      "targetMarkets": [
+        "日本",
+        "韩国",
+        "美国",
+        "德国"
+      ],
+      "actionTip": "每集埋 1 个可视化物证钩子（录音/合同/监控），适合 Kling 4.5 / Seedance 2.6 做质感特写。"
+    },
+    {
+      "id": "ai-fantasy-anime",
+      "name": "AI 奇幻脑洞 / 末世异能漫剧",
+      "quadrant": "blue_ocean",
+      "quadrantLabel": "高潜蓝海",
+      "potentialScore": 89,
+      "crowdingScore": 41,
+      "targetMarkets": [
+        "日本",
+        "东南亚",
+        "拉美",
+        "美国"
+      ],
+      "actionTip": "优先攻男频强视觉奇观与强升级爽感，开篇 3 秒直接给高燃特效大场面抢点击率。"
+    },
+    {
+      "id": "small-lang-remake",
+      "name": "小语种本土译制（德/法/意/葡）",
+      "quadrant": "blue_ocean",
+      "quadrantLabel": "高潜蓝海",
+      "potentialScore": 88,
+      "crowdingScore": 30,
+      "targetMarkets": [
+        "巴西",
+        "墨西哥",
+        "德国",
+        "法国"
+      ],
+      "actionTip": "货币、城市、称谓 100% 替换为当地日常表达，先跑 10 集测首日 ROI 再放大全剧译制。"
+    },
+    {
+      "id": "billionaire-contract",
+      "name": "亿万富翁闪婚 / 豪门契约",
+      "quadrant": "steady_core",
+      "quadrantLabel": "高热稳盘",
+      "potentialScore": 80,
+      "crowdingScore": 89,
+      "targetMarkets": [
+        "美国",
+        "英国",
+        "拉美",
+        "东南亚"
+      ],
+      "actionTip": "切忌照搬国内婆媳/跪舔桥段，欧美版突出「女主独立反击 + 男主克制偏爱」，拉美版强化情绪张力。"
+    },
+    {
+      "id": "werewolf-vampire",
+      "name": "狼人 / 吸血鬼超自然虐恋",
+      "quadrant": "steady_core",
+      "quadrantLabel": "高热稳盘",
+      "potentialScore": 78,
+      "crowdingScore": 72,
+      "targetMarkets": [
+        "美国",
+        "加拿大",
+        "澳大利亚",
+        "英国"
+      ],
+      "actionTip": "狼人变身、血月与森林追逐场景非常适合用 AI 视频补拍 S 级特效镜头，拉升前 3 集吸睛度。"
+    },
+    {
+      "id": "family-betrayal",
+      "name": "家庭背叛 / 身份揭晓打脸",
+      "quadrant": "steady_core",
+      "quadrantLabel": "高热稳盘",
+      "potentialScore": 81,
+      "crowdingScore": 74,
+      "targetMarkets": [
+        "拉美",
+        "东南亚",
+        "美国",
+        "中东"
+      ],
+      "actionTip": "前 90 秒必须把「受辱现场」与「反击伏笔」交代清楚，不要拖到第 5 集才亮底牌。"
+    },
+    {
+      "id": "generic-god-of-war",
+      "name": "换皮战神归来 / 无脑龙王赘婿",
+      "quadrant": "red_ocean",
+      "quadrantLabel": "红海慎入",
+      "potentialScore": 42,
+      "crowdingScore": 94,
+      "targetMarkets": [
+        "国内",
+        "东南亚"
+      ],
+      "actionTip": "除非结合「海外黑帮/特种退役+高制作质感」彻底重构，否则不要直接拿老套战神本出海烧买量费。"
+    },
+    {
+      "id": "cheap-ai-faceswap",
+      "name": "粗制滥造 AI 换脸 / 静态 PPT 拼贴",
+      "quadrant": "red_ocean",
+      "quadrantLabel": "红海慎入",
+      "potentialScore": 35,
+      "crowdingScore": 88,
+      "targetMarkets": [
+        "全平台"
+      ],
+      "actionTip": "坚持「40% 旗舰模型（S级特写）+ 50% 高性价比过渡 + 10% 静态微推拉」工业化分级，守住人物锁脸底线。"
+    },
+    {
+      "id": "ban-minor-nsfw",
+      "name": "涉未成年人擦边 / 校园极端霸凌 / 低俗软色情",
+      "quadrant": "prohibited",
+      "quadrantLabel": "红线禁区",
+      "potentialScore": 0,
+      "crowdingScore": 100,
+      "targetMarkets": [
+        "全球禁用"
+      ],
+      "actionTip": "所有亲密戏必须成年人明示且克制留白；严禁任何高中/校园背景配大尺度亲密或暴力镜头。"
+    },
+    {
+      "id": "ban-violence-religion",
+      "name": "血腥虐待 / 自残诱导 / 宗教种族与政治敏感",
+      "quadrant": "prohibited",
+      "quadrantLabel": "红线禁区",
+      "potentialScore": 0,
+      "crowdingScore": 100,
+      "targetMarkets": [
+        "欧美 / 中东 / 东南亚严禁"
+      ],
+      "actionTip": "出海前必做目标市场文化与敏感词预审；打斗/复仇冲突以智斗、商战、法律与情感反转替代血腥画面。"
+    },
+    {
+      "id": "ban-ip-billing",
+      "name": "伪造名人肖像 / 无版权搬运 / 隐蔽自动续费",
+      "quadrant": "prohibited",
+      "quadrantLabel": "红线禁区",
+      "potentialScore": 0,
+      "crowdingScore": 100,
+      "targetMarkets": [
+        "全球支付与商店严管"
+      ],
+      "actionTip": "AI 角色用原创三视图锚点；W2A 订阅页明示续费周期与退订入口，定期用 duan.cn 拒付自检工具核查通道水位。"
+    }
+  ],
+  "hotTopics": [
+    {
+      "rank": 1,
+      "title": "字节跳动短剧应用PineDrama全球下载达1.44亿次",
+      "sourceCount": 4,
+      "url": "https://duan.cn/story/454f3c8e-ead6-4361-9f32-09b7fafee56a",
+      "latestAt": "2026-12-29T01:59:19.000Z"
+    },
+    {
+      "rank": 2,
+      "title": "QQ音乐上线互动影游《嘘！我的男友是顶流》及虚拟男团EP",
+      "sourceCount": 2,
+      "url": "https://duan.cn/story/621fb302-b99f-4138-8fa5-3e3830923571",
+      "latestAt": "2026-12-29T03:01:48.000Z"
+    },
+    {
+      "rank": 3,
+      "title": "微信视频号升级原生短剧激励，单部最高额外奖500万元",
+      "sourceCount": 2,
+      "url": "https://duan.cn/story/34ca7e2e-c7d5-4ee2-8027-7f8622f0e01a",
+      "latestAt": "2026-12-28T11:00:00.000Z"
+    },
+    {
+      "rank": 4,
+      "title": "抖音将按月限制严重同质化AI短剧账号上传数量",
+      "sourceCount": 2,
+      "url": "https://duan.cn/story/ded3a52d-ff50-49cc-8412-6c0db2d67ab4",
+      "latestAt": "2026-12-27T16:00:00.000Z"
+    },
+    {
+      "rank": 5,
+      "title": "精品短剧收入转向广告为主，拓展品牌合作与IP开发",
+      "sourceCount": 2,
+      "url": "https://duan.cn/story/41e2bfc3-e9b2-44aa-9d38-4cba57de5af6",
+      "latestAt": "2026-12-27T13:41:00.000Z"
+    }
+  ]
+}
