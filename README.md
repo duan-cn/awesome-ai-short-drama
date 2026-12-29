@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>全球首个面向 AI 短剧制片、短剧出海买量、支付风控与 AI Agent 接入的开源实操知识库</strong><br/>
-  <sub>每日自动同步最新行业数据 · Maintained by <a href="https://duan.cn/?ref=github">duan.cn</a> & <a href="https://club.duan.cn/?ref=github">duan.cn 社区</a></sub>
+  <sub>Global Short Drama &amp; AI Micro-Drama Hub: Live 46-country App rankings (ReelShort, DramaBox, NetShort), AI video model cost index &amp; keyless MCP · <a href="https://duan.cn/en?ref=github">English Hub</a> · <a href="https://duan.cn/?ref=github">duan.cn</a> · <a href="https://club.duan.cn/?ref=github">duan.cn 社区</a></sub>
 </p>
 
 <p align="center">
