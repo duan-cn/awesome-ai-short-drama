@@ -35,20 +35,20 @@
 不只看纸面画质，按 AI 短剧真实制片权重评估：**画面物理连贯 + 口型声画同步 + 抽卡可用率 + 单条实际成片成本**。完整动态算分、场景切换与创作者众包抽卡纠偏见 👉 **[duan.cn AI 模型榜](https://duan.cn/rankings/models?ref=github)**。
 
 <!-- LIVE_AI_MODELS:START -->
-_最后同步：2026-12-29 17:33 (UTC+8) · 数据源：[duan.cn AI 模型性价比总榜](https://duan.cn/rankings/models?ref=github)_
+_最后同步：2026-12-29 22:51 (UTC+8) · 数据源：[duan.cn AI 模型性价比总榜](https://duan.cn/rankings/models?ref=github)_
 
 | 排名 | 模型 | 厂商 | 综合分 | 折算有效成本 (元/分) | 抽卡系数 | 定位 / 最适合短剧环节 |
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
-| 1 | **Vidu Q4** | 生数科技 | **87.7** | ¥54/分 | 2.00x | 二次元漫剧主力 & 真人剧 B 级过渡省钱首选 |
-| 2 | **Kling 4.5** | 快手可灵 | **86.5** | ¥168/分 | 1.70x | 全能商业主力 · 45秒长镜头与原生立体声对白 |
-| 3 | **Veo 3.1 Fast** | Google | **86.2** | ¥68/分 | 2.10x | 欧美买量测试素材 & 海外中低预算写实短剧 |
-| 4 | **Veo 3.1 Pro** | Google | **85.5** | ¥180/分 | 1.60x | 欧美付费短剧头部正片 · 原生英文对白与音效同步 |
-| 5 | **Wan 3.0 / HappyWan** | 阿里通义万相 | **85.0** | ¥145/分 | 1.80x | 写实人物美感稳 · 首尾帧衔接与视频重绘强 |
-| 6 | **PixVerse V7** | 爱诗科技 | **84.7** | ¥62/分 | 2.05x | 玄幻/末世/脑洞漫剧高动态特效与快测钩子 |
-| 7 | **海螺 Hailuo 2.5** | MiniMax | **84.3** | ¥104/分 | 1.85x | 都市情感戏、哭戏/爆发戏微表情表现细腻 |
-| 8 | **Seedance 2.6** | 字节跳动 | **82.9** | ¥375/分 | 1.50x | 高预算出海 S 级头部剧 · 极致物理与多镜一致 |
-| 9 | **Runway Gen-4.5** | Runway | **82.0** | ¥164/分 | 1.85x | 欧美写实质感与专业镜头笔刷/运镜轨迹控制 |
-| 10 | **Sora 2** | OpenAI | **82.0** | ¥225/分 | 1.75x | 大场面灾难/科幻/复杂空间调度与长镜头叙事 |
+| 1 | **Wan 3.0 / HappyWan** | 阿里通义万相 | **91.2** | ¥16/分 | 1.80x | 60 集跑量主力 · 渠道低至 ~0.15元/秒，首尾帧与写实美感极稳 |
+| 2 | **Vidu Q4** | 生数科技 | **87.6** | ¥19/分 | 2.00x | 二次元漫剧主力 & 真人剧 B 级多图锁脸过渡 |
+| 3 | **Kling 4.5** | 快手可灵 | **86.6** | ¥56/分 | 1.70x | 全能商业主力 · 45秒长镜头与原生立体声对白 |
+| 4 | **Veo 3.1 Fast** | Google | **85.9** | ¥25/分 | 2.10x | 欧美买量测试素材 & 海外低预算写实短剧 |
+| 5 | **Veo 3.1 Pro** | Google | **85.4** | ¥62/分 | 1.60x | 欧美付费短剧头部正片 · 原生英文对白与音效同步 |
+| 6 | **PixVerse V7** | 爱诗科技 | **84.6** | ¥22/分 | 2.05x | 玄幻/末世/脑洞漫剧高动态特效与快测钩子 |
+| 7 | **海螺 Hailuo 2.5** | MiniMax | **84.3** | ¥36/分 | 1.85x | 都市情感戏、哭戏/爆发戏微表情表现细腻 |
+| 8 | **Seedance 2.6** | 字节跳动 | **83.0** | ¥122/分 | 1.50x | S 级出海头部剧前 3 秒钩子 · 极致物理与最低抽卡率 |
+| 9 | **Runway Gen-4.5** | Runway | **81.8** | ¥58/分 | 1.85x | 欧美写实质感与专业镜头笔刷/运镜轨迹控制 |
+| 10 | **Sora 2** | OpenAI | **81.5** | ¥82/分 | 1.75x | 大场面灾难/科幻/复杂空间调度与长镜头叙事 |
 <!-- LIVE_AI_MODELS:END -->
 
 ---
@@ -67,7 +67,7 @@ _最后同步：2026-12-29 17:33 (UTC+8) · 数据源：[duan.cn AI 模型性价
 基于海外 46 个国家/地区 App 榜单与热播短剧数据，实时识别**蓝海潜力题材、红海同质化预警与审核高压红线**。完整海外热榜与多国 App 趋势见 👉 **[duan.cn 海外榜单](https://duan.cn/rankings/dramas?board=overseas_hot&ref=github)**。
 
 <!-- LIVE_OVERSEAS_RADAR:START -->
-_最后同步：2026-12-29 17:33 (UTC+8) · 数据源：[duan.cn 海外题材机会雷达](https://duan.cn/rankings/dramas?board=overseas_hot&ref=github)_
+_最后同步：2026-12-29 22:51 (UTC+8) · 数据源：[duan.cn 海外题材机会雷达](https://duan.cn/rankings/dramas?board=overseas_hot&ref=github)_
 
 | 题材方向 | 象限判断 | 潜力 / 拥挤度 | 目标市场 | 实操建议 |
 | :--- | :---: | :---: | :--- | :--- |
@@ -103,13 +103,14 @@ _最后同步：2026-12-29 17:33 (UTC+8) · 数据源：[duan.cn 海外题材机
 自动同步自 [duan.cn 热点榜](https://duan.cn/hot?ref=github) 与 [短剧日报](https://duan.cn/daily?ref=github)（严拒公关软广，仅保留一线实操与核心数据信号）：
 
 <!-- LIVE_DAILY_HOT:START -->
-_最后同步：2026-12-29 17:33 (UTC+8) · 数据源：[duan.cn 实时热点榜](https://duan.cn/hot?ref=github)_
+_最后同步：2026-12-29 22:51 (UTC+8) · 数据源：[duan.cn 实时热点榜](https://duan.cn/hot?ref=github)_
 
-1. **[字节跳动短剧应用PineDrama全球下载达1.44亿次](https://duan.cn/story/454f3c8e-ead6-4361-9f32-09b7fafee56a?ref=github)** （4 个信源追踪）
-2. **[QQ音乐上线互动影游《嘘！我的男友是顶流》及虚拟男团EP](https://duan.cn/story/621fb302-b99f-4138-8fa5-3e3830923571?ref=github)** （2 个信源追踪）
-3. **[微信视频号升级原生短剧激励，单部最高额外奖500万元](https://duan.cn/story/34ca7e2e-c7d5-4ee2-8027-7f8622f0e01a?ref=github)** （2 个信源追踪）
-4. **[抖音将按月限制严重同质化AI短剧账号上传数量](https://duan.cn/story/ded3a52d-ff50-49cc-8412-6c0db2d67ab4?ref=github)** （2 个信源追踪）
-5. **[精品短剧收入转向广告为主，拓展品牌合作与IP开发](https://duan.cn/story/41e2bfc3-e9b2-44aa-9d38-4cba57de5af6?ref=github)** （2 个信源追踪）
+1. **[字节跳动短剧应用PineDrama全球下载达1.44亿次](https://duan.cn/story/454f3c8e-ead6-4361-9f32-09b7fafee56a?ref=github)** （6 个信源追踪）
+2. **[广电总局公示2026年12月电视剧、网络剧备案剧目437部](https://duan.cn/story/a48a93f1-794f-4c43-99f3-8f10d0187b9c?ref=github)** （2 个信源追踪）
+3. **[阅文称2026年短剧和漫剧播放量超2000亿次](https://duan.cn/story/a57281ed-af1c-46e8-892c-ad3170ff21b9?ref=github)** （2 个信源追踪）
+4. **[QQ音乐上线互动影游《嘘！我的男友是顶流》及虚拟男团EP](https://duan.cn/story/621fb302-b99f-4138-8fa5-3e3830923571?ref=github)** （2 个信源追踪）
+5. **[抖音启动同质化AI短剧账号月度上传限额](https://duan.cn/story/ded3a52d-ff50-49cc-8412-6c0db2d67ab4?ref=github)** （2 个信源追踪）
+6. **[字节跳动将TikTok短剧并入番茄系](https://duan.cn/story/d96a10ab-1051-43f2-916c-620b90b2aee6?ref=github)** （2 个信源追踪）
 <!-- LIVE_DAILY_HOT:END -->
 
 ---

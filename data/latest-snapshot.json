@@ -1,65 +1,65 @@
 {
-  "syncedAt": "2026-12-29T09:33:16.602Z",
+  "syncedAt": "2026-12-29T14:51:46.968Z",
   "source": "https://duan.cn",
   "modelsUpdatedAt": "2026-12-29",
   "modelsCount": 10,
   "radarCount": 12,
-  "hotTopicsCount": 5,
+  "hotTopicsCount": 7,
   "models": [
     {
       "rank": 1,
-      "slug": "vidu-q4",
-      "name": "Vidu Q4",
-      "vendor": "生数科技",
-      "tierTag": "漫剧省钱王",
-      "duanScore": 87.7,
-      "effectiveCnyPerMin": 54,
-      "rerollFactor": 2,
-      "bestFor": "二次元漫剧主力 & 真人剧 B 级过渡省钱首选"
+      "slug": "wan-3-0",
+      "name": "Wan 3.0 / HappyWan",
+      "vendor": "阿里通义万相",
+      "tierTag": "跑量性价比王",
+      "duanScore": 91.2,
+      "effectiveCnyPerMin": 16,
+      "rerollFactor": 1.8,
+      "bestFor": "60 集跑量主力 · 渠道低至 ~0.15元/秒，首尾帧与写实美感极稳"
     },
     {
       "rank": 2,
+      "slug": "vidu-q4",
+      "name": "Vidu Q4",
+      "vendor": "生数科技",
+      "tierTag": "漫剧锁脸王",
+      "duanScore": 87.6,
+      "effectiveCnyPerMin": 19,
+      "rerollFactor": 2,
+      "bestFor": "二次元漫剧主力 & 真人剧 B 级多图锁脸过渡"
+    },
+    {
+      "rank": 3,
       "slug": "kling-4-5",
       "name": "Kling 4.5",
       "vendor": "快手可灵",
       "tierTag": "商业全能主力",
-      "duanScore": 86.5,
-      "effectiveCnyPerMin": 168,
+      "duanScore": 86.6,
+      "effectiveCnyPerMin": 56,
       "rerollFactor": 1.7,
       "bestFor": "全能商业主力 · 45秒长镜头与原生立体声对白"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "slug": "veo-3-1-fast",
       "name": "Veo 3.1 Fast",
       "vendor": "Google",
       "tierTag": "海外轻量化素材",
-      "duanScore": 86.2,
-      "effectiveCnyPerMin": 68,
+      "duanScore": 85.9,
+      "effectiveCnyPerMin": 25,
       "rerollFactor": 2.1,
-      "bestFor": "欧美买量测试素材 & 海外中低预算写实短剧"
+      "bestFor": "欧美买量测试素材 & 海外低预算写实短剧"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "slug": "veo-3-1-pro",
       "name": "Veo 3.1 Pro",
       "vendor": "Google",
       "tierTag": "欧美原生音画",
-      "duanScore": 85.5,
-      "effectiveCnyPerMin": 180,
+      "duanScore": 85.4,
+      "effectiveCnyPerMin": 62,
       "rerollFactor": 1.6,
       "bestFor": "欧美付费短剧头部正片 · 原生英文对白与音效同步"
-    },
-    {
-      "rank": 5,
-      "slug": "wan-3-0",
-      "name": "Wan 3.0 / HappyWan",
-      "vendor": "阿里通义万相",
-      "tierTag": "写实高性价比",
-      "duanScore": 85,
-      "effectiveCnyPerMin": 145,
-      "rerollFactor": 1.8,
-      "bestFor": "写实人物美感稳 · 首尾帧衔接与视频重绘强"
     },
     {
       "rank": 6,
@@ -67,8 +67,8 @@
       "name": "PixVerse V7",
       "vendor": "爱诗科技",
       "tierTag": "快节奏特效强",
-      "duanScore": 84.7,
-      "effectiveCnyPerMin": 62,
+      "duanScore": 84.6,
+      "effectiveCnyPerMin": 22,
       "rerollFactor": 2.05,
       "bestFor": "玄幻/末世/脑洞漫剧高动态特效与快测钩子"
     },
@@ -79,7 +79,7 @@
       "vendor": "MiniMax",
       "tierTag": "情绪微表情强",
       "duanScore": 84.3,
-      "effectiveCnyPerMin": 104,
+      "effectiveCnyPerMin": 36,
       "rerollFactor": 1.85,
       "bestFor": "都市情感戏、哭戏/爆发戏微表情表现细腻"
     },
@@ -89,10 +89,10 @@
       "name": "Seedance 2.6",
       "vendor": "字节跳动",
       "tierTag": "电影级天花板",
-      "duanScore": 82.9,
-      "effectiveCnyPerMin": 375,
+      "duanScore": 83,
+      "effectiveCnyPerMin": 122,
       "rerollFactor": 1.5,
-      "bestFor": "高预算出海 S 级头部剧 · 极致物理与多镜一致"
+      "bestFor": "S 级出海头部剧前 3 秒钩子 · 极致物理与最低抽卡率"
     },
     {
       "rank": 9,
@@ -100,8 +100,8 @@
       "name": "Runway Gen-4.5",
       "vendor": "Runway",
       "tierTag": "导演级运镜",
-      "duanScore": 82,
-      "effectiveCnyPerMin": 164,
+      "duanScore": 81.8,
+      "effectiveCnyPerMin": 58,
       "rerollFactor": 1.85,
       "bestFor": "欧美写实质感与专业镜头笔刷/运镜轨迹控制"
     },
@@ -111,8 +111,8 @@
       "name": "Sora 2",
       "vendor": "OpenAI",
       "tierTag": "复杂空间物理",
-      "duanScore": 82,
-      "effectiveCnyPerMin": 225,
+      "duanScore": 81.5,
+      "effectiveCnyPerMin": 82,
       "rerollFactor": 1.75,
       "bestFor": "大场面灾难/科幻/复杂空间调度与长镜头叙事"
     }
@@ -289,37 +289,51 @@
     {
       "rank": 1,
       "title": "字节跳动短剧应用PineDrama全球下载达1.44亿次",
-      "sourceCount": 4,
+      "sourceCount": 6,
       "url": "https://duan.cn/story/454f3c8e-ead6-4361-9f32-09b7fafee56a",
-      "latestAt": "2026-12-29T01:59:19.000Z"
+      "latestAt": "2026-12-29T09:32:33.000Z"
     },
     {
       "rank": 2,
+      "title": "广电总局公示2026年12月电视剧、网络剧备案剧目437部",
+      "sourceCount": 2,
+      "url": "https://duan.cn/story/a48a93f1-794f-4c43-99f3-8f10d0187b9c",
+      "latestAt": "2026-12-29T08:14:24.000Z"
+    },
+    {
+      "rank": 3,
+      "title": "阅文称2026年短剧和漫剧播放量超2000亿次",
+      "sourceCount": 2,
+      "url": "https://duan.cn/story/a57281ed-af1c-46e8-892c-ad3170ff21b9",
+      "latestAt": "2026-12-29T06:05:16.000Z"
+    },
+    {
+      "rank": 4,
       "title": "QQ音乐上线互动影游《嘘！我的男友是顶流》及虚拟男团EP",
       "sourceCount": 2,
       "url": "https://duan.cn/story/621fb302-b99f-4138-8fa5-3e3830923571",
       "latestAt": "2026-12-29T03:01:48.000Z"
     },
     {
-      "rank": 3,
+      "rank": 5,
+      "title": "抖音启动同质化AI短剧账号月度上传限额",
+      "sourceCount": 2,
+      "url": "https://duan.cn/story/ded3a52d-ff50-49cc-8412-6c0db2d67ab4",
+      "latestAt": "2026-12-29T02:00:00.000Z"
+    },
+    {
+      "rank": 6,
+      "title": "字节跳动将TikTok短剧并入番茄系",
+      "sourceCount": 2,
+      "url": "https://duan.cn/story/d96a10ab-1051-43f2-916c-620b90b2aee6",
+      "latestAt": "2026-12-28T08:53:29.000Z"
+    },
+    {
+      "rank": 7,
       "title": "微信视频号升级原生短剧激励，单部最高额外奖500万元",
       "sourceCount": 2,
       "url": "https://duan.cn/story/34ca7e2e-c7d5-4ee2-8027-7f8622f0e01a",
       "latestAt": "2026-12-28T11:00:00.000Z"
-    },
-    {
-      "rank": 4,
-      "title": "抖音将按月限制严重同质化AI短剧账号上传数量",
-      "sourceCount": 2,
-      "url": "https://duan.cn/story/ded3a52d-ff50-49cc-8412-6c0db2d67ab4",
-      "latestAt": "2026-12-27T16:00:00.000Z"
-    },
-    {
-      "rank": 5,
-      "title": "精品短剧收入转向广告为主，拓展品牌合作与IP开发",
-      "sourceCount": 2,
-      "url": "https://duan.cn/story/41e2bfc3-e9b2-44aa-9d38-4cba57de5af6",
-      "latestAt": "2026-12-27T13:41:00.000Z"
     }
   ]
 }
