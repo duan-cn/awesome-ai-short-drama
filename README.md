@@ -136,7 +136,8 @@ _最后同步：2026-12-29 17:33 (UTC+8) · 数据源：[duan.cn 实时热点榜
 
 ## 7. 开源提示词、单国榜单与风控实操清单
 
-- 🎬 [AI 短剧 90 秒分镜 & 首 3 秒强钩子 Prompt 模板](./prompts/ai-short-drama-storyboard.md)
+- 🎬 [AI 短剧 & 漫剧 16 套导演分镜 Prompt 单页库（中英双语可直接复制）](https://duan.cn/prompts?ref=github) · [本地模板](./prompts/ai-short-drama-storyboard.md)
+- 🎁 [8 大 AI 视频模型每日免费额度、降价与开源部署追踪](https://duan.cn/rankings/models/deals?ref=github)
 - 🤖 [可灵 Kling vs Vidu vs 万相 Wan vs 即梦 Seedance：AI 短剧视频模型实测对比](https://duan.cn/qa/kling-vs-vidu-vs-wan?ref=github)
 - 💰 [2026 AI 短剧视频模型真实成片单价与 60 集预算实测对比](https://duan.cn/qa/ai-video-models-cost?ref=github)
 - ⚔️ [ReelShort vs DramaBox vs NetShort 实时排名与打法对比（46 国数据）](https://duan.cn/qa/reelshort-vs-dramabox?ref=github)
