@@ -126,7 +126,7 @@ function renderHotTopics(hotPayload) {
   ];
   topics.slice(0, 6).forEach((item, idx) => {
     const title = escapeCell(item.title || "热点动态");
-    const rawUrl = item.links?.story || item.links?.aihot || "https://duan.cn/hot";
+    const rawUrl = item.links?.story || item.links?.duan || "https://duan.cn/hot";
     const link = rawUrl.includes("?") ? `${rawUrl}&ref=github` : `${rawUrl}?ref=github`;
     const srcCount = item.sourceCount ? `（${item.sourceCount} 个信源追踪）` : "";
     lines.push(`${idx + 1}. **[${title}](${link})** ${srcCount}`);
@@ -203,7 +203,7 @@ async function main() {
           rank: h.rank,
           title: h.title,
           sourceCount: h.sourceCount,
-          url: h.links?.story || h.links?.aihot || "https://duan.cn/hot",
+          url: h.links?.story || h.links?.duan || "https://duan.cn/hot",
           latestAt: h.latestAt,
         })),
       },
