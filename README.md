@@ -41,7 +41,7 @@
 不只看纸面画质，按 AI 短剧真实制片权重评估：**画面物理连贯 + 口型声画同步 + 抽卡可用率 + 单条实际成片成本**。完整动态算分、场景切换与创作者众包抽卡纠偏见 👉 **[duan.cn AI 模型榜](https://duan.cn/rankings/models?ref=github)**。
 
 <!-- LIVE_AI_MODELS:START -->
-_最后同步：2026-12-30 13:27 (UTC+8) · 数据源：[duan.cn AI 模型性价比总榜](https://duan.cn/rankings/models?ref=github)_
+_最后同步：2026-12-30 14:39 (UTC+8) · 数据源：[duan.cn AI 模型性价比总榜](https://duan.cn/rankings/models?ref=github)_
 
 | 排名 | 模型 | 厂商 | 综合分 | 折算有效成本 (元/分) | 抽卡系数 | 定位 / 最适合短剧环节 |
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
@@ -73,7 +73,7 @@ _最后同步：2026-12-30 13:27 (UTC+8) · 数据源：[duan.cn AI 模型性价
 基于海外 46 个国家/地区 App 榜单与热播短剧数据，实时识别**蓝海潜力题材、红海同质化预警与审核高压红线**。完整海外热榜与多国 App 趋势见 👉 **[duan.cn 海外榜单](https://duan.cn/rankings/dramas?board=overseas_hot&ref=github)**。
 
 <!-- LIVE_OVERSEAS_RADAR:START -->
-_最后同步：2026-12-30 13:27 (UTC+8) · 数据源：[duan.cn 海外题材机会雷达](https://duan.cn/rankings/dramas?board=overseas_hot&ref=github)_
+_最后同步：2026-12-30 14:39 (UTC+8) · 数据源：[duan.cn 海外题材机会雷达](https://duan.cn/rankings/dramas?board=overseas_hot&ref=github)_
 
 | 题材方向 | 象限判断 | 潜力 / 拥挤度 | 目标市场 | 实操建议 |
 | :--- | :---: | :---: | :--- | :--- |
@@ -111,7 +111,7 @@ _最后同步：2026-12-30 13:27 (UTC+8) · 数据源：[duan.cn 海外题材机
 自动同步自 [duan.cn 热点榜](https://duan.cn/hot?ref=github) 与 [短剧日报](https://duan.cn/daily?ref=github)（严拒公关软广，仅保留一线实操与核心数据信号）：
 
 <!-- LIVE_DAILY_HOT:START -->
-_最后同步：2026-12-30 13:27 (UTC+8) · 数据源：[duan.cn 实时热点榜](https://duan.cn/hot?ref=github)_
+_最后同步：2026-12-30 14:39 (UTC+8) · 数据源：[duan.cn 实时热点榜](https://duan.cn/hot?ref=github)_
 
 1. **[字节跳动短剧应用PineDrama全球下载达1.44亿次](https://duan.cn/story/454f3c8e-ead6-4361-9f32-09b7fafee56a?ref=github)** （8 个信源追踪）
 2. **[抖音版权中心推出AI剧限时激励](https://duan.cn/story/1d05983b-5127-4ae3-b3f8-4376c8186c85?ref=github)** （2 个信源追踪）
