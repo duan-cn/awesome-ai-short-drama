@@ -1,0 +1,27 @@
+# duan.cn 原创拆解与一线实战专栏（每日自动同步）
+
+> 把晦涩的平台分账新政、46 国实时海外榜单与 AI 视频模型渠道底价，翻译成一线操盘手直接能用的实操清单。
+> 完整实时数据与 RSS 订阅见：[duan.cn](https://duan.cn/?ref=github-article) · [`/feed/originals.xml`](https://duan.cn/feed/originals.xml) · [`/feed/club.xml`](https://duan.cn/feed/club.xml)
+
+## 原创深度拆解
+
+| 日期 | 标题 | GitHub 阅读 | 主站原文 |
+| :--- | :--- | :---: | :---: |
+| 2026-12-30 | **红果发布 2027 年一季度 AI 剧扶持政策，10 类重点题材可额外获 +10% 分成** | [阅读摘要](./2026-12-30-la5p4qwir8kx.md) | [duan.cn 原文 →](https://duan.cn/items/la5p4qwir8kx9yh3wy11u8g9v?ref=github-article) |
+| 2026-12-29 | **2026 年终 46 国海外短剧实测复盘：ReelShort 登顶美日巴免费下载榜，BlinkDrama 冲至美区第 2，4 类新题材受关注** | [阅读摘要](./2026-12-29-fjm48pdiejlb.md) | [duan.cn 原文 →](https://duan.cn/items/fjm48pdiejlbtyrs66xojjtz2?ref=github-article) |
+| 2026-12-29 | **2026 年终实测 10 款 AI 视频模型渠道价：60 集 AI 短剧如何将全剧算力预算控制在 1,500–2,980 元？** | [阅读摘要](./2026-12-29-n8242cvif4af.md) | [duan.cn 原文 →](https://duan.cn/items/n8242cvif4affgrrcm1r56uvz?ref=github-article) |
+
+## 社区精选实操帖（club.duan.cn）
+
+- **2026-12-30** · [PineDrama 1.44 亿下载背后：海外「免费 IAA 短剧」真的打穿付费墙了吗？（附 12-30 46 国榜单实测与四区回本账）](https://club.duan.cn/d/65?ref=github-article)
+- **2026-12-30** · [60集AI短剧算力只要1500元？中小团队该砍哪笔预算、保哪类镜头？](https://club.duan.cn/d/64?ref=github-article)
+- **2026-12-30** · [红果 AI 剧新政拆解：抖音版权中心 10 类重点扶持额外给 +10% 分成（可叠加），怎么卡 4000 万热度拿满 60 天？](https://club.duan.cn/d/62?ref=github-article)
+- **2026-12-29** · [2026 年终 46 国海外短剧实测复盘：ReelShort 横扫美日巴榜首、BlinkDrama 冲进美区 #2，这 4 类新题材正在悄悄吃肉](https://club.duan.cn/d/61?ref=github-article)
+- **2026-12-29** · [2026 年终实测 10 款 AI 视频模型真实渠道价：60 集 AI 短剧全剧算力 1,500–2,980 元怎么配？（附官网原价避坑对照）](https://club.duan.cn/d/60?ref=github-article)
+- **2026-12-29** · [德国圣诞周短剧App少了3款进百强，买量预算该砍吗？](https://club.duan.cn/d/59?ref=github-article)
+- **2026-12-29** · [免费开源｜4 套即插即用 AI 短剧 Skill 模板（卡点诊断、分镜翻译、成本速算与出海本地化）](https://club.duan.cn/d/58?ref=github-article)
+- **2026-12-29** · [AI 短剧分镜与图生视频提示词实战词典（中英对照）：三视图锁脸、运镜公式与防崩手清单](https://club.duan.cn/d/57?ref=github-article)
+- **2026-12-29** · [别去闲鱼花 299 买资料了：AI 短剧剧本工业化写法 + 3 套免费可直接复制的提示词模板](https://club.duan.cn/d/56?ref=github-article)
+- **2026-12-29** · [做一部 60 集 AI 短剧到底花多少钱？1 秒、1 分钟与全剧算力账本（附降本 50% 混合方案）](https://club.duan.cn/d/55?ref=github-article)
+- **2026-12-29** · [AI 短剧视频模型怎么选？Kling 4.5 / Wan 3.0 / Seedance 2.6 / Vidu Q4 / Veo 真实成片单价与性价比横评](https://club.duan.cn/d/54?ref=github-article)
+- **2026-12-29** · [出海IAA短剧App怎么防模拟器刷广告？保住结算回款的5道防线](https://club.duan.cn/d/53?ref=github-article)
