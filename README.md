@@ -8,9 +8,15 @@
 <p align="center">
   <a href="https://duan.cn/?ref=github"><img src="https://img.shields.io/badge/Live_Data-duan.cn-111827?style=flat-square" alt="duan.cn" /></a>
   <a href="https://duan.cn/rankings/models?ref=github"><img src="https://img.shields.io/badge/AI_Models-性价比天梯-c83226?style=flat-square" alt="AI Model Rankings" /></a>
-  <a href="https://duan.cn/tools?ref=github"><img src="https://img.shields.io/badge/Tools-出海工具箱-176b75?style=flat-square" alt="Tools" /></a>
+  <a href="https://duan.cn/tools/revenue?ref=github"><img src="https://img.shields.io/badge/Tool-红果AI剧分账计算器-176b75?style=flat-square" alt="Hongguo AI Revenue Calculator" /></a>
+  <a href="https://duan.cn/subscribe?ref=github"><img src="https://img.shields.io/badge/Free_Bot-公司群每日早报-0f766e?style=flat-square" alt="Daily Group Briefing" /></a>
   <a href="https://duan.cn/agent?ref=github"><img src="https://img.shields.io/badge/MCP-Ready-4f46e5?style=flat-square" alt="MCP Ready" /></a>
   <a href="https://club.duan.cn/t/ai-drama?ref=github"><img src="https://img.shields.io/badge/Community-AI_短剧板块-b87624?style=flat-square" alt="Community" /></a>
+</p>
+
+<p align="center">
+  <a href="https://duan.cn/rankings/overseas?ref=github-badge"><img src="https://duan.cn/og/badge/overseas-top5.svg" alt="duan.cn 海外短剧 App 实时 Top 5" width="48%" /></a>
+  <a href="https://duan.cn/rankings/models?ref=github-badge"><img src="https://duan.cn/og/badge/ai-models.svg" alt="duan.cn AI 短剧视频模型性价比 Top 5" width="48%" /></a>
 </p>
 
 ---
@@ -89,6 +95,8 @@ _最后同步：2026-12-30 13:27 (UTC+8) · 数据源：[duan.cn 海外题材机
 
 | 工具 | 核心用途 | 在线入口 |
 | :--- | :--- | :--- |
+| **红果 / 抖音 AI 剧分账计算器** | 内置 2027 Q1 版权中心 10 类重点题材 +10% 叠加激励与 4000 万热度 60 天系数，一键测算回本热度与净利 | [立即使用 →](https://duan.cn/tools/revenue?ref=github) |
+| **免费公司群早报订阅器** | 1 分钟接入飞书 / 企微 / 钉钉 / Telegram 机器人，每天 08:35 自动推送短剧早报与海外飙升榜 | [立即接入 →](https://duan.cn/subscribe?ref=github) |
 | **拒付红线自检 (Visa VAMP / Mastercard ECM)** | 输入月交易笔数、争议与欺诈笔数，秒算距 1.5% VAMP 警戒线的安全余量与应急动作 | [立即使用 →](https://duan.cn/tools/chargeback?ref=github) |
 | **AI 分镜提示词速配** | 按题材、情绪、镜头语言与目标视频模型，自动生成中英双语导演级分镜 Prompt | [立即使用 →](https://duan.cn/tools/ai-prompt?ref=github) |
 | **短剧投流 ROI 回本测算** | 纯本地离线计算 CPM / CTR / 付费率 / 充值回收周期，敏感投放数据零上传 | [立即使用 →](https://duan.cn/tools/roi?ref=github) |
