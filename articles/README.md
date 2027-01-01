@@ -7,6 +7,7 @@
 
 | 日期 | 标题 | GitHub 阅读 | 主站原文 |
 | :--- | :--- | :---: | :---: |
+| 2027-01-01 | **2027-01-01 正式执行：红果 AI 剧画风差 4 倍、版权系数涨到 1.5，叠加视频号 3 倍与四大电商品牌池，Q1 短剧怎么算账才不白干？** | [阅读摘要](./2027-01-01-oa0f303dmgmr.md) | [duan.cn 原文 →](https://duan.cn/items/oa0f303dmgmr1zsoit1v34k2n?ref=github-article) |
 | 2026-12-31 | **46 国榜单实测：Kuku 马甲冲进美区免费榜 #8、Pocket FM 年化破 6 亿美元，印度短剧双雄怎么打穿欧美？** | [阅读摘要](./2026-12-31-zjh7scqkh4s4.md) | [duan.cn 原文 →](https://duan.cn/items/zjh7scqkh4s4b2ud20d7nyz2d?ref=github-article) |
 | 2026-12-30 | **红果发布 2027 年一季度 AI 剧扶持政策，10 类重点题材可额外获 +10% 分成** | [阅读摘要](./2026-12-30-la5p4qwir8kx.md) | [duan.cn 原文 →](https://duan.cn/items/la5p4qwir8kx9yh3wy11u8g9v?ref=github-article) |
 | 2026-12-29 | **2026 年终 46 国海外短剧实测复盘：ReelShort 登顶美日巴免费下载榜，BlinkDrama 冲至美区第 2，4 类新题材受关注** | [阅读摘要](./2026-12-29-fjm48pdiejlb.md) | [duan.cn 原文 →](https://duan.cn/items/fjm48pdiejlbtyrs66xojjtz2?ref=github-article) |
@@ -14,6 +15,7 @@
 
 ## 社区精选实操帖（club.duan.cn）
 
+- **2027-01-01** · [2027-01-01 正式执行：红果 AI 剧画风差 4 倍、版权系数涨到 1.5，叠加视频号 3 倍与四大电商品牌池，Q1 短剧怎么算账才不白干？](https://club.duan.cn/d/68?ref=github-article)
 - **2026-12-31** · [印度短剧双雄反杀欧美：Kuku 净赚 18.3 亿卢比携 37 国马甲冲进美区 #8，Pocket FM 年化破 6 亿美元，一线出海团队能抄什么作业？](https://club.duan.cn/d/67?ref=github-article)
 - **2026-12-30** · [承制报价从 1,500 元/分跌到 150 元/分，为何有人靠 Seed/HappyWan 单年回款 75 万美元？拆清 2027 AI 短剧的三层赚钱账](https://club.duan.cn/d/66?ref=github-article)
 - **2026-12-30** · [PineDrama 1.44 亿下载背后：海外「免费 IAA 短剧」真的打穿付费墙了吗？（附 12-30 46 国榜单实测与四区回本账）](https://club.duan.cn/d/65?ref=github-article)
@@ -25,4 +27,3 @@
 - **2026-12-29** · [免费开源｜4 套即插即用 AI 短剧 Skill 模板（卡点诊断、分镜翻译、成本速算与出海本地化）](https://club.duan.cn/d/58?ref=github-article)
 - **2026-12-29** · [AI 短剧分镜与图生视频提示词实战词典（中英对照）：三视图锁脸、运镜公式与防崩手清单](https://club.duan.cn/d/57?ref=github-article)
 - **2026-12-29** · [别去闲鱼花 299 买资料了：AI 短剧剧本工业化写法 + 3 套免费可直接复制的提示词模板](https://club.duan.cn/d/56?ref=github-article)
-- **2026-12-29** · [做一部 60 集 AI 短剧到底花多少钱？1 秒、1 分钟与全剧算力账本（附降本 50% 混合方案）](https://club.duan.cn/d/55?ref=github-article)
