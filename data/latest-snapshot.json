@@ -1,10 +1,10 @@
 {
-  "syncedAt": "2026-12-30T06:39:27.810Z",
+  "syncedAt": "2027-01-01T08:35:17.665Z",
   "source": "https://duan.cn",
-  "modelsUpdatedAt": "2026-12-30",
+  "modelsUpdatedAt": "2027-01-01",
   "modelsCount": 10,
   "radarCount": 12,
-  "hotTopicsCount": 7,
+  "hotTopicsCount": 5,
   "models": [
     {
       "rank": 1,
@@ -139,7 +139,7 @@
       "quadrant": "blue_ocean",
       "quadrantLabel": "高潜蓝海",
       "potentialScore": 90,
-      "crowdingScore": 42,
+      "crowdingScore": 41,
       "targetMarkets": [
         "日本",
         "韩国",
@@ -169,7 +169,7 @@
       "quadrant": "blue_ocean",
       "quadrantLabel": "高潜蓝海",
       "potentialScore": 88,
-      "crowdingScore": 30,
+      "crowdingScore": 31,
       "targetMarkets": [
         "巴西",
         "墨西哥",
@@ -199,7 +199,7 @@
       "quadrant": "steady_core",
       "quadrantLabel": "高热稳盘",
       "potentialScore": 78,
-      "crowdingScore": 73,
+      "crowdingScore": 72,
       "targetMarkets": [
         "美国",
         "加拿大",
@@ -288,52 +288,38 @@
   "hotTopics": [
     {
       "rank": 1,
-      "title": "字节跳动短剧应用PineDrama全球下载达1.44亿次",
-      "sourceCount": 8,
-      "url": "https://duan.cn/story/454f3c8e-ead6-4361-9f32-09b7fafee56a",
-      "latestAt": "2026-12-30T03:56:39.000Z"
+      "title": "抖音上调AI剧分成系数并增加首发激励",
+      "sourceCount": 2,
+      "url": "https://duan.cn/story/84a7f789-1f2c-48cc-ab51-07ec9997c110",
+      "latestAt": "2027-01-01T04:45:06.000Z"
     },
     {
       "rank": 2,
-      "title": "抖音版权中心推出AI剧限时激励",
-      "sourceCount": 2,
-      "url": "https://duan.cn/story/1d05983b-5127-4ae3-b3f8-4376c8186c85",
-      "latestAt": "2026-12-30T03:30:00.000Z"
+      "title": "字节跳动短剧应用PineDrama全球下载达1.44亿次",
+      "sourceCount": 3,
+      "url": "https://duan.cn/story/454f3c8e-ead6-4361-9f32-09b7fafee56a",
+      "latestAt": "2026-12-31T15:33:00.000Z"
     },
     {
       "rank": 3,
-      "title": "阅文称2026年短剧和漫剧播放量超2000亿次",
-      "sourceCount": 3,
-      "url": "https://duan.cn/story/a57281ed-af1c-46e8-892c-ad3170ff21b9",
-      "latestAt": "2026-12-30T03:28:16.089Z"
+      "title": "广电总局部署微短剧扶持与常态治理",
+      "sourceCount": 4,
+      "url": "https://duan.cn/story/d956e954-879e-48dd-b0ce-6abf83390e7a",
+      "latestAt": "2026-12-31T04:45:05.816Z"
     },
     {
       "rank": 4,
-      "title": "抖音按月限制严重同质化AI短剧账号上传量",
+      "title": "豆包否认Seedance营收、额度转售及推理芯片传闻",
       "sourceCount": 2,
-      "url": "https://duan.cn/story/ded3a52d-ff50-49cc-8412-6c0db2d67ab4",
-      "latestAt": "2026-12-30T02:15:27.000Z"
+      "url": "https://duan.cn/story/37bab62b-c75c-44f2-9ae8-004044ee6ae6",
+      "latestAt": "2026-12-31T01:31:22.000Z"
     },
     {
       "rank": 5,
-      "title": "广电总局公示2026年12月电视剧、网络剧备案剧目437部",
+      "title": "2026年电视剧、网络剧备案2740部，12月437部",
       "sourceCount": 2,
       "url": "https://duan.cn/story/a48a93f1-794f-4c43-99f3-8f10d0187b9c",
-      "latestAt": "2026-12-29T08:14:24.000Z"
-    },
-    {
-      "rank": 6,
-      "title": "QQ音乐上线互动影游《嘘！我的男友是顶流》及虚拟男团EP",
-      "sourceCount": 2,
-      "url": "https://duan.cn/story/621fb302-b99f-4138-8fa5-3e3830923571",
-      "latestAt": "2026-12-29T03:01:48.000Z"
-    },
-    {
-      "rank": 7,
-      "title": "字节跳动将TikTok短剧并入番茄系",
-      "sourceCount": 2,
-      "url": "https://duan.cn/story/d96a10ab-1051-43f2-916c-620b90b2aee6",
-      "latestAt": "2026-12-28T08:53:29.000Z"
+      "latestAt": "2026-12-31T05:00:00.000Z"
     }
   ]
 }
