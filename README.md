@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>全球首个面向 AI 短剧制片、短剧出海买量、支付风控与 AI Agent 接入的开源实操知识库</strong><br/>
-  <sub>Global Short Drama &amp; AI Micro-Drama Hub (v1.16.3): Live 46-country dual-platform App rankings, 260+ hit drama profiles, 80+ Ask reports, 30 App PK comparisons, 12 free tools &amp; 14-tool keyless MCP · <a href="https://duan.cn/en?ref=github">English Hub</a> · <a href="https://duan.cn/?ref=github">duan.cn</a> · <a href="https://club.duan.cn/?ref=github">duan.cn 社区</a></sub>
+  <sub>Global Short Drama &amp; AI Micro-Drama Hub (v1.16.4): Live 46-country dual-platform App rankings, 260+ hit drama profiles, 80+ Ask reports, 40 director prompts, 16 industry guides, 30 App PK comparisons, 12 free tools &amp; 14-tool keyless MCP · <a href="https://duan.cn/en?ref=github">English Hub</a> · <a href="https://duan.cn/?ref=github">duan.cn</a> · <a href="https://club.duan.cn/?ref=github">duan.cn 社区</a></sub>
 </p>
 
 <p align="center">
@@ -155,12 +155,13 @@ claude mcp add --transport http duan-cn https://duan.cn/api/mcp
 
 ---
 
-## 7. Ask 研报库、热播剧档案、App PK 与风控实操清单（v1.16.3）
+## 7. Ask 研报库、热播剧档案、App PK 与风控实操清单（v1.16.4）
 
 - 🔎 [Ask duan.cn 实时行业研报库（80+ 篇数据研报，输入问题 10 秒直连真数据生成）](https://duan.cn/ask?ref=github)
 - 🔥 [短剧热播剧榜与 260+ 部热播剧单剧走势档案页（真人 / 漫剧 / AI 剧 / 新剧 / 海外爆款）](https://duan.cn/rankings/dramas?ref=github)
 - ⚔️ **30 组头部海外短剧 App 实时深度 PK（中英双语）**：[ReelShort vs DramaBox](https://duan.cn/rankings/compare/reelshort-vs-dramabox?ref=github) · [NetShort vs DramaWave](https://duan.cn/rankings/compare/netshort-vs-dramawave?ref=github) · [中文权威拆解](https://duan.cn/qa/reelshort-vs-dramabox?ref=github) · [English Global Hub](https://duan.cn/en?ref=github)
-- 🎬 [AI 短剧 & 漫剧 20 套导演分镜 Prompt 单页库（中英双语可直接复制）](https://duan.cn/prompts?ref=github) · [本地模板](./prompts/ai-short-drama-storyboard.md)
+- 🎬 [AI 短剧 & 漫剧 40 套导演分镜 Prompt 单页库（4 大类各 10 套，中英双语可直接复制）](https://duan.cn/prompts?ref=github) · [本地模板](./prompts/ai-short-drama-storyboard.md)
+- 📖 [短剧行业权威指南库（16 篇深度口径指南）](https://duan.cn/qa?ref=github) — 新增 [W2A 落地页与付费墙转化](https://duan.cn/qa/w2a-landing-page-funnel?ref=github) · [多语种译制与 AI 配音成本](https://duan.cn/qa/overseas-localization-dubbing?ref=github) · [2027 60 集 AI 漫剧 SOP 与成本账单](https://duan.cn/qa/ai-comic-drama-production-sop?ref=github) · [2027 国内微短剧备案红线](https://duan.cn/qa/domestic-short-drama-filing-2027?ref=github)
 - 🎁 [8 大 AI 视频模型每日免费额度、降价与开源部署追踪](https://duan.cn/rankings/models/deals?ref=github)
 - 🤖 [可灵 Kling vs Vidu vs 万相 Wan vs 即梦 Seedance：AI 短剧视频模型实测对比](https://duan.cn/qa/kling-vs-vidu-vs-wan?ref=github)
 - 💰 [2026–2027 AI 短剧视频模型真实成片单价与 60 集预算实测对比](https://duan.cn/qa/ai-video-models-cost?ref=github)
