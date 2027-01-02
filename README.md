@@ -2,13 +2,13 @@
 
 <p align="center">
   <strong>全球首个面向 AI 短剧制片、短剧出海买量、支付风控与 AI Agent 接入的开源实操知识库</strong><br/>
-  <sub>Global Short Drama &amp; AI Micro-Drama Hub (v1.15.2): Live 46-country dual-platform App rankings, 190+ hit drama profiles, 50+ Ask reports, 20 App PK comparisons, 12 free tools &amp; 14-tool keyless MCP · <a href="https://duan.cn/en?ref=github">English Hub</a> · <a href="https://duan.cn/?ref=github">duan.cn</a> · <a href="https://club.duan.cn/?ref=github">duan.cn 社区</a></sub>
+  <sub>Global Short Drama &amp; AI Micro-Drama Hub (v1.16.3): Live 46-country dual-platform App rankings, 260+ hit drama profiles, 80+ Ask reports, 30 App PK comparisons, 12 free tools &amp; 14-tool keyless MCP · <a href="https://duan.cn/en?ref=github">English Hub</a> · <a href="https://duan.cn/?ref=github">duan.cn</a> · <a href="https://club.duan.cn/?ref=github">duan.cn 社区</a></sub>
 </p>
 
 <p align="center">
   <a href="https://duan.cn/?ref=github"><img src="https://img.shields.io/badge/Live_Data-duan.cn-111827?style=flat-square" alt="duan.cn" /></a>
   <a href="https://glama.ai/mcp/connectors/cn.duan/short-drama-mcp"><img src="https://glama.ai/mcp/connectors/cn.duan/short-drama-mcp/badges/score.svg" alt="duan.cn MCP connector on Glama" /></a>
-  <a href="https://duan.cn/ask?ref=github"><img src="https://img.shields.io/badge/Ask_duan.cn-50%2B_实时研报-4f46e5?style=flat-square" alt="Ask duan.cn" /></a>
+  <a href="https://duan.cn/ask?ref=github"><img src="https://img.shields.io/badge/Ask_duan.cn-80%2B_实时研报-4f46e5?style=flat-square" alt="Ask duan.cn" /></a>
   <a href="https://duan.cn/rankings/models?ref=github"><img src="https://img.shields.io/badge/AI_Models-性价比天梯-c83226?style=flat-square" alt="AI Model Rankings" /></a>
   <a href="https://duan.cn/tools?ref=github"><img src="https://img.shields.io/badge/Tools-12_款免费出海工具-176b75?style=flat-square" alt="12 Free Tools" /></a>
   <a href="https://duan.cn/subscribe?ref=github"><img src="https://img.shields.io/badge/Free_Bot-公司群每日早报-0f766e?style=flat-square" alt="Daily Group Briefing" /></a>
@@ -41,7 +41,7 @@
 不只看纸面画质，按 AI 短剧真实制片权重评估：**画面物理连贯 + 口型声画同步 + 抽卡可用率 + 单条实际成片成本**。完整动态算分、场景切换与创作者众包抽卡纠偏见 👉 **[duan.cn AI 模型榜](https://duan.cn/rankings/models?ref=github)**。
 
 <!-- LIVE_AI_MODELS:START -->
-_最后同步：2027-01-02 08:35 (UTC+8) · 数据源：[duan.cn AI 模型性价比总榜](https://duan.cn/rankings/models?ref=github)_
+_最后同步：2027-01-02 21:14 (UTC+8) · 数据源：[duan.cn AI 模型性价比总榜](https://duan.cn/rankings/models?ref=github)_
 
 | 排名 | 模型 | 厂商 | 综合分 | 折算有效成本 (元/分) | 抽卡系数 | 定位 / 最适合短剧环节 |
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
@@ -73,7 +73,7 @@ _最后同步：2027-01-02 08:35 (UTC+8) · 数据源：[duan.cn AI 模型性价
 基于海外 46 个国家/地区 App 榜单与热播短剧数据，实时识别**蓝海潜力题材、红海同质化预警与审核高压红线**。完整海外热榜与多国 App 趋势见 👉 **[duan.cn 海外榜单](https://duan.cn/rankings/dramas?board=overseas_hot&ref=github)**。
 
 <!-- LIVE_OVERSEAS_RADAR:START -->
-_最后同步：2027-01-02 08:35 (UTC+8) · 数据源：[duan.cn 海外题材机会雷达](https://duan.cn/rankings/dramas?board=overseas_hot&ref=github)_
+_最后同步：2027-01-02 21:14 (UTC+8) · 数据源：[duan.cn 海外题材机会雷达](https://duan.cn/rankings/dramas?board=overseas_hot&ref=github)_
 
 | 题材方向 | 象限判断 | 潜力 / 拥挤度 | 目标市场 | 实操建议 |
 | :--- | :---: | :---: | :--- | :--- |
@@ -117,21 +117,21 @@ _最后同步：2027-01-02 08:35 (UTC+8) · 数据源：[duan.cn 海外题材机
 自动同步自 [duan.cn 热点榜](https://duan.cn/hot?ref=github) 与 [短剧日报](https://duan.cn/daily?ref=github)（严拒公关软广，仅保留一线实操与核心数据信号）：
 
 <!-- LIVE_DAILY_HOT:START -->
-_最后同步：2027-01-02 08:35 (UTC+8) · 数据源：[duan.cn 实时热点榜](https://duan.cn/hot?ref=github)_
+_最后同步：2027-01-02 21:14 (UTC+8) · 数据源：[duan.cn 实时热点榜](https://duan.cn/hot?ref=github)_
 
-1. **[抖音集团上调部分AI剧免费分成系数，新增首发激励](https://duan.cn/story/84a7f789-1f2c-48cc-ab51-07ec9997c110?ref=github)** （2 个信源追踪）
-2. **[《Half of Everything》长合集播放表现对比](https://duan.cn/story/bfe4d00a-3bbf-4266-b2ea-43ad99bfe687?ref=github)** （1 个信源追踪）
-3. **[印尼SIMPATI流量套餐捆绑ShortMax等两项会员](https://duan.cn/story/6fd2e73d-e45f-4ce8-b624-9f804531b4c5?ref=github)** （1 个信源追踪）
-4. **[横店影视城元旦迎来大量游客，古装短剧拍摄体验受欢迎](https://duan.cn/story/34fc25c2-c88b-4a25-b9bf-0d0d28d29629?ref=github)** （1 个信源追踪）
-5. **[冬冬复盘AI短剧出海选题](https://duan.cn/story/d27c14f2-6a98-4a53-bb1d-63fe41bb5dbb?ref=github)** （1 个信源追踪）
-6. **[2026年AI短剧产能激增，真人短剧收缩](https://duan.cn/story/acd76878-9497-490c-ae7f-92ef841cf5c2?ref=github)** （1 个信源追踪）
+1. **[Bible Saga挂牌2.9万美元，申报利润率为0%](https://duan.cn/story/910a6802-b4d2-43b4-add5-7fa286f7f442?ref=github)** （2 个信源追踪）
+2. **[AI降低中国短剧制作成本，爆款仍难求](https://duan.cn/story/a1281ae4-86d3-4dc1-98f1-53df9be8bb91?ref=github)** （1 个信源追踪）
+3. **[方知微对比实测MAGI-2与MiniMax H3短剧制作效果](https://duan.cn/story/273d6f4e-c392-4bd3-afdc-e41ae7a9dd40?ref=github)** （1 个信源追踪）
+4. **[Fizgig 支持单卡为 MiniMax H3 训练多角色 LoRA](https://duan.cn/story/2a3a00e6-21e8-49ef-8216-2285de96dd51?ref=github)** （1 个信源追踪）
+5. **[印尼语萌宝短剧播放破2亿，国产剧本如何本地化？](https://duan.cn/story/5b041485-e3d9-48ac-8800-4d97b40295c6?ref=github)** （1 个信源追踪）
+6. **[短剧首次写入新年贺词，与电影、电视并列](https://duan.cn/story/21004e2e-34be-45a9-9c5f-f4320f8a812b?ref=github)** （2 个信源追踪）
 <!-- LIVE_DAILY_HOT:END -->
 
 ---
 
 ## 6. AI Agent / MCP 1 分钟接入配置（14 个远程只读工具）
 
-`duan.cn` 原生提供标准 **Model Context Protocol (MCP)** 远程端点（共 **14 个只读工具**，新增 `duanhot_ask_report` 实时研报检索），零 API Key 即可让 Claude Code、Claude Desktop、Cursor、Windsurf 或自研 Agent 实时读取 46 国 App 榜、190+ 热播剧单剧档案、50+ 篇 Ask 实时研报与 AI 视频模型底价天梯。
+`duan.cn` 原生提供标准 **Model Context Protocol (MCP)** 远程端点（共 **14 个只读工具**，新增 `duanhot_ask_report` 实时研报检索），零 API Key 即可让 Claude Code、Claude Desktop、Cursor、Windsurf 或自研 Agent 实时读取 46 国 App 榜、260+ 热播剧单剧档案、80+ 篇 Ask 实时研报与 AI 视频模型底价天梯。
 
 ```bash
 # Claude Code 一键接入
@@ -155,11 +155,11 @@ claude mcp add --transport http duan-cn https://duan.cn/api/mcp
 
 ---
 
-## 7. Ask 研报库、热播剧档案、App PK 与风控实操清单（v1.15.2）
+## 7. Ask 研报库、热播剧档案、App PK 与风控实操清单（v1.16.3）
 
-- 🔎 [Ask duan.cn 实时行业研报库（50+ 篇数据研报，输入问题 10 秒直连真数据生成）](https://duan.cn/ask?ref=github)
-- 🔥 [短剧热播剧榜与 190+ 部热播剧单剧走势档案页（真人 / 漫剧 / AI 剧 / 新剧 / 海外爆款）](https://duan.cn/rankings/dramas?ref=github)
-- ⚔️ **20 组头部海外短剧 App 实时深度 PK（中英双语）**：[ReelShort vs DramaBox](https://duan.cn/rankings/compare/reelshort-vs-dramabox?ref=github) · [NetShort vs DramaWave](https://duan.cn/rankings/compare/netshort-vs-dramawave?ref=github) · [中文权威拆解](https://duan.cn/qa/reelshort-vs-dramabox?ref=github) · [English Global Hub](https://duan.cn/en?ref=github)
+- 🔎 [Ask duan.cn 实时行业研报库（80+ 篇数据研报，输入问题 10 秒直连真数据生成）](https://duan.cn/ask?ref=github)
+- 🔥 [短剧热播剧榜与 260+ 部热播剧单剧走势档案页（真人 / 漫剧 / AI 剧 / 新剧 / 海外爆款）](https://duan.cn/rankings/dramas?ref=github)
+- ⚔️ **30 组头部海外短剧 App 实时深度 PK（中英双语）**：[ReelShort vs DramaBox](https://duan.cn/rankings/compare/reelshort-vs-dramabox?ref=github) · [NetShort vs DramaWave](https://duan.cn/rankings/compare/netshort-vs-dramawave?ref=github) · [中文权威拆解](https://duan.cn/qa/reelshort-vs-dramabox?ref=github) · [English Global Hub](https://duan.cn/en?ref=github)
 - 🎬 [AI 短剧 & 漫剧 20 套导演分镜 Prompt 单页库（中英双语可直接复制）](https://duan.cn/prompts?ref=github) · [本地模板](./prompts/ai-short-drama-storyboard.md)
 - 🎁 [8 大 AI 视频模型每日免费额度、降价与开源部署追踪](https://duan.cn/rankings/models/deals?ref=github)
 - 🤖 [可灵 Kling vs Vidu vs 万相 Wan vs 即梦 Seedance：AI 短剧视频模型实测对比](https://duan.cn/qa/kling-vs-vidu-vs-wan?ref=github)
