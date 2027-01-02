@@ -41,7 +41,7 @@
 不只看纸面画质，按 AI 短剧真实制片权重评估：**画面物理连贯 + 口型声画同步 + 抽卡可用率 + 单条实际成片成本**。完整动态算分、场景切换与创作者众包抽卡纠偏见 👉 **[duan.cn AI 模型榜](https://duan.cn/rankings/models?ref=github)**。
 
 <!-- LIVE_AI_MODELS:START -->
-_最后同步：2027-01-01 16:35 (UTC+8) · 数据源：[duan.cn AI 模型性价比总榜](https://duan.cn/rankings/models?ref=github)_
+_最后同步：2027-01-02 08:35 (UTC+8) · 数据源：[duan.cn AI 模型性价比总榜](https://duan.cn/rankings/models?ref=github)_
 
 | 排名 | 模型 | 厂商 | 综合分 | 折算有效成本 (元/分) | 抽卡系数 | 定位 / 最适合短剧环节 |
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
@@ -73,17 +73,17 @@ _最后同步：2027-01-01 16:35 (UTC+8) · 数据源：[duan.cn AI 模型性价
 基于海外 46 个国家/地区 App 榜单与热播短剧数据，实时识别**蓝海潜力题材、红海同质化预警与审核高压红线**。完整海外热榜与多国 App 趋势见 👉 **[duan.cn 海外榜单](https://duan.cn/rankings/dramas?board=overseas_hot&ref=github)**。
 
 <!-- LIVE_OVERSEAS_RADAR:START -->
-_最后同步：2027-01-01 16:35 (UTC+8) · 数据源：[duan.cn 海外题材机会雷达](https://duan.cn/rankings/dramas?board=overseas_hot&ref=github)_
+_最后同步：2027-01-02 08:35 (UTC+8) · 数据源：[duan.cn 海外题材机会雷达](https://duan.cn/rankings/dramas?board=overseas_hot&ref=github)_
 
 | 题材方向 | 象限判断 | 潜力 / 拥挤度 | 目标市场 | 实操建议 |
 | :--- | :---: | :---: | :--- | :--- |
 | **银发黄昏恋 / 50+ 熟龄逆袭** | 高潜蓝海 | 93 / 28 | 美国·英国·加拿大 | 前 3 集切入「中年遭弃→隐藏身份/重启人生→真爱守护」，字幕字号放大 15%，避免年轻化网络黑话。 |
-| **强反转悬疑 / 职场财阀双强** | 高潜蓝海 | 90 / 41 | 日本·韩国·美国 | 每集埋 1 个可视化物证钩子（录音/合同/监控），适合 Kling 4.5 / Seedance 2.6 做质感特写。 |
+| **强反转悬疑 / 职场财阀双强** | 高潜蓝海 | 90 / 42 | 日本·韩国·美国 | 每集埋 1 个可视化物证钩子（录音/合同/监控），适合 Kling 4.5 / Seedance 2.6 做质感特写。 |
 | **AI 奇幻脑洞 / 末世异能漫剧** | 高潜蓝海 | 89 / 41 | 日本·东南亚·拉美 | 优先攻男频强视觉奇观与强升级爽感，开篇 3 秒直接给高燃特效大场面抢点击率。 |
 | **小语种本土译制（德/法/意/葡）** | 高潜蓝海 | 88 / 31 | 巴西·墨西哥·德国 | 货币、城市、称谓 100% 替换为当地日常表达，先跑 10 集测首日 ROI 再放大全剧译制。 |
 | **亿万富翁闪婚 / 豪门契约** | 高热稳盘 | 80 / 90 | 美国·英国·拉美 | 切忌照搬国内婆媳/跪舔桥段，欧美版突出「女主独立反击 + 男主克制偏爱」，拉美版强化情绪张力。 |
 | **狼人 / 吸血鬼超自然虐恋** | 高热稳盘 | 78 / 72 | 美国·加拿大·澳大利亚 | 狼人变身、血月与森林追逐场景非常适合用 AI 视频补拍 S 级特效镜头，拉升前 3 集吸睛度。 |
-| **换皮战神归来 / 无脑龙王赘婿** | 红海慎入 | 42 / 94 | 国内·东南亚 | 除非结合「海外黑帮/特种退役+高制作质感」彻底重构，否则不要直接拿老套战神本出海烧买量费。 |
+| **换皮战神归来 / 无脑龙王赘婿** | 红海慎入 | 42 / 93 | 国内·东南亚 | 除非结合「海外黑帮/特种退役+高制作质感」彻底重构，否则不要直接拿老套战神本出海烧买量费。 |
 | **涉未成年人擦边 / 校园极端霸凌 / 低俗软色情** | 红线禁区 | 0 / 100 | 全球禁用 | 所有亲密戏必须成年人明示且克制留白；严禁任何高中/校园背景配大尺度亲密或暴力镜头。 |
 <!-- LIVE_OVERSEAS_RADAR:END -->
 
@@ -117,13 +117,14 @@ _最后同步：2027-01-01 16:35 (UTC+8) · 数据源：[duan.cn 海外题材机
 自动同步自 [duan.cn 热点榜](https://duan.cn/hot?ref=github) 与 [短剧日报](https://duan.cn/daily?ref=github)（严拒公关软广，仅保留一线实操与核心数据信号）：
 
 <!-- LIVE_DAILY_HOT:START -->
-_最后同步：2027-01-01 16:35 (UTC+8) · 数据源：[duan.cn 实时热点榜](https://duan.cn/hot?ref=github)_
+_最后同步：2027-01-02 08:35 (UTC+8) · 数据源：[duan.cn 实时热点榜](https://duan.cn/hot?ref=github)_
 
-1. **[抖音上调AI剧分成系数并增加首发激励](https://duan.cn/story/84a7f789-1f2c-48cc-ab51-07ec9997c110?ref=github)** （2 个信源追踪）
-2. **[字节跳动短剧应用PineDrama全球下载达1.44亿次](https://duan.cn/story/454f3c8e-ead6-4361-9f32-09b7fafee56a?ref=github)** （3 个信源追踪）
-3. **[广电总局部署微短剧扶持与常态治理](https://duan.cn/story/d956e954-879e-48dd-b0ce-6abf83390e7a?ref=github)** （4 个信源追踪）
-4. **[豆包否认Seedance营收、额度转售及推理芯片传闻](https://duan.cn/story/37bab62b-c75c-44f2-9ae8-004044ee6ae6?ref=github)** （2 个信源追踪）
-5. **[2026年电视剧、网络剧备案2740部，12月437部](https://duan.cn/story/a48a93f1-794f-4c43-99f3-8f10d0187b9c?ref=github)** （2 个信源追踪）
+1. **[抖音集团上调部分AI剧免费分成系数，新增首发激励](https://duan.cn/story/84a7f789-1f2c-48cc-ab51-07ec9997c110?ref=github)** （2 个信源追踪）
+2. **[《Half of Everything》长合集播放表现对比](https://duan.cn/story/bfe4d00a-3bbf-4266-b2ea-43ad99bfe687?ref=github)** （1 个信源追踪）
+3. **[印尼SIMPATI流量套餐捆绑ShortMax等两项会员](https://duan.cn/story/6fd2e73d-e45f-4ce8-b624-9f804531b4c5?ref=github)** （1 个信源追踪）
+4. **[横店影视城元旦迎来大量游客，古装短剧拍摄体验受欢迎](https://duan.cn/story/34fc25c2-c88b-4a25-b9bf-0d0d28d29629?ref=github)** （1 个信源追踪）
+5. **[冬冬复盘AI短剧出海选题](https://duan.cn/story/d27c14f2-6a98-4a53-bb1d-63fe41bb5dbb?ref=github)** （1 个信源追踪）
+6. **[2026年AI短剧产能激增，真人短剧收缩](https://duan.cn/story/acd76878-9497-490c-ae7f-92ef841cf5c2?ref=github)** （1 个信源追踪）
 <!-- LIVE_DAILY_HOT:END -->
 
 ---

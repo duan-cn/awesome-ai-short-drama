@@ -1,10 +1,10 @@
 {
-  "syncedAt": "2027-01-01T08:35:17.665Z",
+  "syncedAt": "2027-01-02T00:35:12.130Z",
   "source": "https://duan.cn",
-  "modelsUpdatedAt": "2027-01-01",
+  "modelsUpdatedAt": "2027-01-02",
   "modelsCount": 10,
   "radarCount": 12,
-  "hotTopicsCount": 5,
+  "hotTopicsCount": 10,
   "models": [
     {
       "rank": 1,
@@ -139,7 +139,7 @@
       "quadrant": "blue_ocean",
       "quadrantLabel": "高潜蓝海",
       "potentialScore": 90,
-      "crowdingScore": 41,
+      "crowdingScore": 42,
       "targetMarkets": [
         "日本",
         "韩国",
@@ -214,7 +214,7 @@
       "quadrant": "steady_core",
       "quadrantLabel": "高热稳盘",
       "potentialScore": 81,
-      "crowdingScore": 74,
+      "crowdingScore": 73,
       "targetMarkets": [
         "拉美",
         "东南亚",
@@ -229,7 +229,7 @@
       "quadrant": "red_ocean",
       "quadrantLabel": "红海慎入",
       "potentialScore": 42,
-      "crowdingScore": 94,
+      "crowdingScore": 93,
       "targetMarkets": [
         "国内",
         "东南亚"
@@ -288,38 +288,73 @@
   "hotTopics": [
     {
       "rank": 1,
-      "title": "抖音上调AI剧分成系数并增加首发激励",
+      "title": "抖音集团上调部分AI剧免费分成系数，新增首发激励",
       "sourceCount": 2,
       "url": "https://duan.cn/story/84a7f789-1f2c-48cc-ab51-07ec9997c110",
-      "latestAt": "2027-01-01T04:45:06.000Z"
+      "latestAt": "2027-01-01T13:27:59.000Z"
     },
     {
       "rank": 2,
+      "title": "《Half of Everything》长合集播放表现对比",
+      "sourceCount": 1,
+      "url": "https://duan.cn/story/bfe4d00a-3bbf-4266-b2ea-43ad99bfe687",
+      "latestAt": "2027-01-01T08:13:31.000Z"
+    },
+    {
+      "rank": 3,
+      "title": "印尼SIMPATI流量套餐捆绑ShortMax等两项会员",
+      "sourceCount": 1,
+      "url": "https://duan.cn/story/6fd2e73d-e45f-4ce8-b624-9f804531b4c5",
+      "latestAt": "2027-01-01T07:04:59.000Z"
+    },
+    {
+      "rank": 4,
+      "title": "横店影视城元旦迎来大量游客，古装短剧拍摄体验受欢迎",
+      "sourceCount": 1,
+      "url": "https://duan.cn/story/34fc25c2-c88b-4a25-b9bf-0d0d28d29629",
+      "latestAt": "2027-01-01T13:41:53.000Z"
+    },
+    {
+      "rank": 5,
+      "title": "冬冬复盘AI短剧出海选题",
+      "sourceCount": 1,
+      "url": "https://duan.cn/story/d27c14f2-6a98-4a53-bb1d-63fe41bb5dbb",
+      "latestAt": "2027-01-01T03:19:16.000Z"
+    },
+    {
+      "rank": 6,
+      "title": "2026年AI短剧产能激增，真人短剧收缩",
+      "sourceCount": 1,
+      "url": "https://duan.cn/story/acd76878-9497-490c-ae7f-92ef841cf5c2",
+      "latestAt": "2027-01-01T11:00:00.000Z"
+    },
+    {
+      "rank": 7,
+      "title": "2026年短剧复盘：AI剧占新增九成以上，真人剧项目分化",
+      "sourceCount": 1,
+      "url": "https://duan.cn/story/76691e04-8082-486e-af94-c116346d560c",
+      "latestAt": "2027-01-01T00:51:00.000Z"
+    },
+    {
+      "rank": 8,
       "title": "字节跳动短剧应用PineDrama全球下载达1.44亿次",
-      "sourceCount": 3,
+      "sourceCount": 2,
       "url": "https://duan.cn/story/454f3c8e-ead6-4361-9f32-09b7fafee56a",
       "latestAt": "2026-12-31T15:33:00.000Z"
     },
     {
-      "rank": 3,
-      "title": "广电总局部署微短剧扶持与常态治理",
-      "sourceCount": 4,
-      "url": "https://duan.cn/story/d956e954-879e-48dd-b0ce-6abf83390e7a",
-      "latestAt": "2026-12-31T04:45:05.816Z"
+      "rank": 9,
+      "title": "近30位海外台胞走访吉林影视取景地",
+      "sourceCount": 1,
+      "url": "https://duan.cn/story/f9ed4431-1cfb-4375-b01a-62ad3042437f",
+      "latestAt": "2027-01-01T08:33:26.000Z"
     },
     {
-      "rank": 4,
-      "title": "豆包否认Seedance营收、额度转售及推理芯片传闻",
-      "sourceCount": 2,
-      "url": "https://duan.cn/story/37bab62b-c75c-44f2-9ae8-004044ee6ae6",
-      "latestAt": "2026-12-31T01:31:22.000Z"
-    },
-    {
-      "rank": 5,
-      "title": "2026年电视剧、网络剧备案2740部，12月437部",
-      "sourceCount": 2,
-      "url": "https://duan.cn/story/a48a93f1-794f-4c43-99f3-8f10d0187b9c",
-      "latestAt": "2026-12-31T05:00:00.000Z"
+      "rank": 10,
+      "title": "习近平新年贺词首次提及短剧，六部剧亮相视频",
+      "sourceCount": 1,
+      "url": "https://duan.cn/story/9dd0daf2-d005-437c-9b71-e4abc8320935",
+      "latestAt": "2027-01-01T06:12:29.000Z"
     }
   ]
 }
