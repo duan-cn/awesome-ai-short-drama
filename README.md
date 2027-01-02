@@ -2,13 +2,13 @@
 
 <p align="center">
   <strong>全球首个面向 AI 短剧制片、短剧出海买量、支付风控与 AI Agent 接入的开源实操知识库</strong><br/>
-  <sub>Global Short Drama &amp; AI Micro-Drama Hub (v1.16.4): Live 46-country dual-platform App rankings, 260+ hit drama profiles, 80+ Ask reports, 40 director prompts, 16 industry guides, 30 App PK comparisons, 12 free tools &amp; 14-tool keyless MCP · <a href="https://duan.cn/en?ref=github">English Hub</a> · <a href="https://duan.cn/?ref=github">duan.cn</a> · <a href="https://club.duan.cn/?ref=github">duan.cn 社区</a></sub>
+  <sub>Global Short Drama &amp; AI Micro-Drama Hub (v1.16.5): Live 46-country dual-platform App rankings, 260+ hit drama profiles, 120+ Ask reports, 40 director prompts, 16 industry guides, 30 App PK comparisons, 12 free tools &amp; 14-tool keyless MCP · <a href="https://duan.cn/en?ref=github">English Hub</a> · <a href="https://duan.cn/?ref=github">duan.cn</a> · <a href="https://club.duan.cn/?ref=github">duan.cn 社区</a></sub>
 </p>
 
 <p align="center">
   <a href="https://duan.cn/?ref=github"><img src="https://img.shields.io/badge/Live_Data-duan.cn-111827?style=flat-square" alt="duan.cn" /></a>
   <a href="https://glama.ai/mcp/connectors/cn.duan/short-drama-mcp"><img src="https://glama.ai/mcp/connectors/cn.duan/short-drama-mcp/badges/score.svg" alt="duan.cn MCP connector on Glama" /></a>
-  <a href="https://duan.cn/ask?ref=github"><img src="https://img.shields.io/badge/Ask_duan.cn-80%2B_实时研报-4f46e5?style=flat-square" alt="Ask duan.cn" /></a>
+  <a href="https://duan.cn/ask?ref=github"><img src="https://img.shields.io/badge/Ask_duan.cn-120%2B_实时研报-4f46e5?style=flat-square" alt="Ask duan.cn" /></a>
   <a href="https://duan.cn/rankings/models?ref=github"><img src="https://img.shields.io/badge/AI_Models-性价比天梯-c83226?style=flat-square" alt="AI Model Rankings" /></a>
   <a href="https://duan.cn/tools?ref=github"><img src="https://img.shields.io/badge/Tools-12_款免费出海工具-176b75?style=flat-square" alt="12 Free Tools" /></a>
   <a href="https://duan.cn/subscribe?ref=github"><img src="https://img.shields.io/badge/Free_Bot-公司群每日早报-0f766e?style=flat-square" alt="Daily Group Briefing" /></a>
@@ -131,7 +131,7 @@ _最后同步：2027-01-02 21:14 (UTC+8) · 数据源：[duan.cn 实时热点榜
 
 ## 6. AI Agent / MCP 1 分钟接入配置（14 个远程只读工具）
 
-`duan.cn` 原生提供标准 **Model Context Protocol (MCP)** 远程端点（共 **14 个只读工具**，新增 `duanhot_ask_report` 实时研报检索），零 API Key 即可让 Claude Code、Claude Desktop、Cursor、Windsurf 或自研 Agent 实时读取 46 国 App 榜、260+ 热播剧单剧档案、80+ 篇 Ask 实时研报与 AI 视频模型底价天梯。
+`duan.cn` 原生提供标准 **Model Context Protocol (MCP)** 远程端点（共 **14 个只读工具**，新增 `duanhot_ask_report` 实时研报检索），零 API Key 即可让 Claude Code、Claude Desktop、Cursor、Windsurf 或自研 Agent 实时读取 46 国 App 榜、260+ 热播剧单剧档案、120+ 篇 Ask 实时研报与 AI 视频模型底价天梯。
 
 ```bash
 # Claude Code 一键接入
@@ -155,9 +155,9 @@ claude mcp add --transport http duan-cn https://duan.cn/api/mcp
 
 ---
 
-## 7. Ask 研报库、热播剧档案、App PK 与风控实操清单（v1.16.4）
+## 7. Ask 研报库、热播剧档案、App PK 与风控实操清单（v1.16.5）
 
-- 🔎 [Ask duan.cn 实时行业研报库（80+ 篇数据研报，输入问题 10 秒直连真数据生成）](https://duan.cn/ask?ref=github)
+- 🔎 [Ask duan.cn 实时行业研报库（120+ 篇数据研报，输入问题 10 秒直连真数据生成）](https://duan.cn/ask?ref=github)
 - 🔥 [短剧热播剧榜与 260+ 部热播剧单剧走势档案页（真人 / 漫剧 / AI 剧 / 新剧 / 海外爆款）](https://duan.cn/rankings/dramas?ref=github)
 - ⚔️ **30 组头部海外短剧 App 实时深度 PK（中英双语）**：[ReelShort vs DramaBox](https://duan.cn/rankings/compare/reelshort-vs-dramabox?ref=github) · [NetShort vs DramaWave](https://duan.cn/rankings/compare/netshort-vs-dramawave?ref=github) · [中文权威拆解](https://duan.cn/qa/reelshort-vs-dramabox?ref=github) · [English Global Hub](https://duan.cn/en?ref=github)
 - 🎬 [AI 短剧 & 漫剧 40 套导演分镜 Prompt 单页库（4 大类各 10 套，中英双语可直接复制）](https://duan.cn/prompts?ref=github) · [本地模板](./prompts/ai-short-drama-storyboard.md)
